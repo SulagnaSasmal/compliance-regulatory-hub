@@ -1,5 +1,7 @@
 ﻿# Asset Atrium Compliance Framework
 
+> **Disclaimer: Asset Atrium is not a real product.** This is a portfolio sample that shows compliance documentation work. There is no Asset Atrium service, and SunBridge and FGS are made-up names. The limits, data and labels such as “Internal Use Only” are examples only. This sample is not legal or compliance advice, and no company has endorsed it.
+
 Enterprise HTML documentation for the investment compliance capabilities of SunBridge Asset Atrium Manager (FGS) — covering pre-trade compliance, post-trade monitoring, investment mandate management, exposure limits, regulatory reporting, breach management, and audit governance.
 
 ## Overview

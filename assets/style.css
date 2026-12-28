@@ -251,3 +251,7 @@ footer {
   nav.sidebar { width: 100%; min-width: unset; position: static; height: auto; }
   .content { padding: 20px 18px 40px; }
 }
+
+/* Disclaimer shown at the top of every page */
+.disclaimer { margin-bottom: 24px; padding: 14px 18px; font-size: 14px; line-height: 1.6; color: var(--text); background: var(--sidebar-bg); border: 1px solid var(--border); border-left: 4px solid var(--warn-bd); border-radius: 8px; }
+.disclaimer strong { display: block; font-size: 15px; }
